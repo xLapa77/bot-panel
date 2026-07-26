@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bot Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box" id="loginBox">
+<h2>🔐 Logowanie</h2>
+
+<input id="key" placeholder="Klucz dostępu">
+
+<button onclick="login()">Zaloguj</button>
+
+<p id="error"></p>
+</div>
+
+<div class="box" id="panel" style="display:none">
+
+<h1>Bot Panel</h1>
+
+<input id="nick" placeholder="Nick">
+
+<input id="server" placeholder="Serwer">
+
+<button id="start">START</button>
+
+<button id="stop">STOP</button>
+
+<h3>Status: <span id="status">Offline</span></h3>
+
+<pre id="logs"></pre>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
